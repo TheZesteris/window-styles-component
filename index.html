@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Window Styles We Install</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Inter', sans-serif; color: #222; background: #fff; line-height: 1.6; }
+
+    .windows-section {
+      background: #fff;
+      padding: 80px 24px;
+    }
+    .windows-section h2 {
+      text-align: center;
+      font-size: 36px;
+      font-weight: 800;
+      color: #111;
+      margin-bottom: 12px;
+    }
+    .windows-section .section-sub {
+      text-align: center;
+      font-size: 15px;
+      color: #666;
+      max-width: 600px;
+      margin: 0 auto 50px;
+    }
+    .windows-grid {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .window-card {
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid #eee;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .window-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+    }
+    .window-card-img {
+      width: 100%;
+      height: 180px;
+      object-fit: contain;
+      background: #f0f0f0;
+    }
+    .window-card-body {
+      padding: 20px;
+    }
+    .window-card-body h3 {
+      font-size: 18px;
+      font-weight: 700;
+      color: #111;
+      margin-bottom: 6px;
+    }
+    .window-card-body p {
+      font-size: 13px;
+      color: #666;
+      line-height: 1.5;
+    }
+
+    @media (max-width: 768px) {
+      .windows-grid { grid-template-columns: 1fr; }
+      .windows-section h2 { font-size: 28px; }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="windows-section">
+    <h2>Window Styles We Install</h2>
+    <p class="section-sub">We install a full range of window styles to match any home. Here's what's available.</p>
+    <div class="windows-grid">
+      <div class="window-card">
+        <img class="window-card-img" src="casement.gif" alt="Casement Window">
+        <div class="window-card-body">
+          <h3>Casement</h3>
+          <p>Hinged at the side and swing outward for maximum airflow and a tight seal.</p>
+        </div>
+      </div>
+      <div class="window-card">
+        <img class="window-card-img" src="awning.gif" alt="Awning Window">
+        <div class="window-card-body">
+          <h3>Awning</h3>
+          <p>Hinged at the top and swing out from the bottom. Great for ventilation even during light rain.</p>
+        </div>
+      </div>
+      <div class="window-card">
+        <img class="window-card-img" src="double-hung.gif" alt="Double-Hung Window">
+        <div class="window-card-body">
+          <h3>Double-Hung</h3>
+          <p>Two sashes capable of sliding up and down. The most popular style in homes.</p>
+        </div>
+      </div>
+      <div class="window-card">
+        <img class="window-card-img" src="single-hung.gif" alt="Single-Hung Window">
+        <div class="window-card-body">
+          <h3>Single-Hung</h3>
+          <p>Slides up from the bottom, while the top sash stays stationary.</p>
+        </div>
+      </div>
+      <div class="window-card">
+        <img class="window-card-img" src="picture.avif" alt="Picture Window">
+        <div class="window-card-body">
+          <h3>Picture</h3>
+          <p>Fixed frames that do not operate. Designed to maximize natural light and views.</p>
+        </div>
+      </div>
+      <div class="window-card">
+        <img class="window-card-img" src="sliding.gif" alt="Sliding Window">
+        <div class="window-card-body">
+          <h3>Sliding</h3>
+          <p>Open horizontally, gliding on a track from one side to the other.</p>
+        </div>
+      </div>
+      <div class="window-card">
+        <img class="window-card-img" src="custom.avif" alt="Custom Window">
+        <div class="window-card-body">
+          <h3>Custom</h3>
+          <p>Made-to-order windows not found in the standard offering. Built to your exact specs.</p>
+        </div>
+      </div>
+      <div class="window-card">
+        <img class="window-card-img" src="pass-through.gif" alt="Pass Through Window">
+        <div class="window-card-body">
+          <h3>Pass Through</h3>
+          <p>Slides, folds or pushes open to pass items between spaces.</p>
+        </div>
+      </div>
+      <div class="window-card">
+        <img class="window-card-img" src="bay.avif" alt="Bay Window">
+        <div class="window-card-body">
+          <h3>Bay</h3>
+          <p>Fixed and operable windows form a curve that extends out from a home's exterior.</p>
+        </div>
+      </div>
+      <div class="window-card">
+        <img class="window-card-img" src="bow.avif" alt="Bow Window">
+        <div class="window-card-body">
+          <h3>Bow</h3>
+          <p>Four or more windows, each the same size and shape, joined to form a smooth curve.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
